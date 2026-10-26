@@ -24,7 +24,7 @@ UE5上で実際に動作させ、Unreal Insights (Timing Insights) を用いてG
 *   **AoS処理時間:** 272.6 ms
 *   **SoA処理時間:** 145.64 ms
 
-`![Unreal Insights Result](./insights_result.png)`
+![Unreal Insights Result](./insights_result.png)
 
 ## 4. 考察
 SoAレイアウトに変更することで、AoSと比較して処理時間がほぼ半減（約1.87倍の高速化）しました。
